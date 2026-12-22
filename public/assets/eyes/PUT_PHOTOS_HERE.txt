@@ -1,0 +1,5 @@
+Either: left-eye.jpg AND right-eye.jpg
+Or:     both.jpg (one photo with both eyes; used first if present)
+Names are lowercase. Landscape close-ups, 1500px+ wide, work best.
+Then set the pupil position in src/config.js.
+These photos become PUBLIC once you publish the site.

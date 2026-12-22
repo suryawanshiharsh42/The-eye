@@ -1,0 +1,6 @@
+html,body,#root,main,.stage{margin:0;height:100%;overflow:hidden;background:#05020a;color:#f5dfe3;font-family:Georgia,serif}
+.veil{position:fixed;inset:0;background:#05020a;opacity:0;pointer-events:none}
+p{position:fixed;top:45%;left:10%;right:10%;text-align:center}
+button{position:fixed;right:20px;bottom:20px;background:none;border:0;color:inherit;font:inherit;opacity:.6;cursor:pointer}
+button:hover,button:focus-visible{opacity:1}
+.stage canvas{touch-action:none;cursor:grab}.stage canvas:active{cursor:grabbing}
